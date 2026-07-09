@@ -1,0 +1,1 @@
+My name is Jason Harwell. Currently I am a delivery associate for Amazon, and I am a student in an ai centric software engineering bootcamp. For fun I like to watch football.
